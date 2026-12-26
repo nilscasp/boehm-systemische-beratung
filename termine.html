@@ -4,15 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Termine & Erstgespräch | Bertram Böhm — Systemische Beratung für Unternehmen</title>
-  <meta name="description" content="Seminartermine 2026/2027 und vertrauliche Erstberatung. Systemische Aufstellungen für Unternehmen mit Bertram Böhm in Eching bei München.">
-  <meta name="keywords" content="Aufstellungsseminar, Termine 2026, Erstgespräch, Organisationsaufstellung, Systemische Beratung, Unternehmen, Eching, München, Bertram Böhm">
+  <meta name="description" content="Seminartermine 2027 und vertrauliche Erstberatung. Systemische Aufstellungen für Unternehmen mit Bertram Böhm in Eching bei München.">
+  <meta name="keywords" content="Aufstellungsseminar, Termine 2027, Erstgespräch, Organisationsaufstellung, Systemische Beratung, Unternehmen, Eching, München, Bertram Böhm">
   <meta name="author" content="Bertram Böhm">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://boehm-organisationsaufstellungen.de/termine.html">
 
   <!-- Open Graph -->
   <meta property="og:title" content="Termine & Erstgespräch | Bertram Böhm — Systemische Beratung">
-  <meta property="og:description" content="Seminartermine 2026/2027 und vertrauliche Erstberatung. Systemische Aufstellungen für Unternehmen mit Bertram Böhm in Eching bei München.">
+  <meta property="og:description" content="Seminartermine 2027 und vertrauliche Erstberatung. Systemische Aufstellungen für Unternehmen mit Bertram Böhm in Eching bei München.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="de_DE">
   <meta property="og:url" content="https://boehm-organisationsaufstellungen.de/termine.html">
@@ -28,8 +28,7 @@
   <style>
     /* Termine page — past items */
     .termin-item--past {
-      opacity: 0.5;
-      pointer-events: none;
+      display: none;
     }
     .termin-item--past .termin-item__date {
       background: var(--color-text-light);
@@ -203,7 +202,7 @@
         <a href="index.html">Startseite</a> &gt; Termine & Erstgespräch
       </nav>
       <h1>Termine & Erstgespräch</h1>
-      <p>Seminartermine 2026/2027 und vertrauliche Erstberatung.</p>
+      <p>Seminartermine 2027 und vertrauliche Erstberatung.</p>
     </div>
   </header>
 
@@ -232,10 +231,10 @@
       </div>
     </section>
 
-    <!-- ========== Seminartermine 2026 ========== -->
+    <!-- ========== Seminartermine 2027 ========== -->
     <section class="section section--alt" id="termine">
       <div class="container">
-        <h2 class="text-center mb-lg">Seminartermine 2026 / 2027</h2>
+        <h2 class="text-center mb-lg">Seminartermine 2027</h2>
         <div class="termin-list">
 
           <!-- 1/26 — VERGANGEN -->
@@ -303,8 +302,8 @@
             </div>
           </div>
 
-          <!-- 6/26 — NEXT upcoming, highlighted -->
-          <div class="termin-item termin-item--next">
+          <!-- 6/26 — VERGANGEN -->
+          <div class="termin-item termin-item--past">
             <div class="termin-item__date">
               <span class="termin-item__day">24</span>
               <span class="termin-item__month">Okt. 2026</span>
@@ -312,14 +311,12 @@
             <div class="termin-item__info">
               <p class="termin-item__title">Aufstellungsseminar</p>
               <p class="termin-item__detail">10:00–17:00 | ASZ Eching</p>
-            </div>
-            <div class="termin-item__cta">
-              <a href="#anmeldung" class="btn btn--primary">Platz reservieren</a>
+              <span class="termin-item__badge">Vergangen</span>
             </div>
           </div>
 
-          <!-- 1/27 -->
-          <div class="termin-item">
+          <!-- 1/27 — NEXT upcoming, highlighted -->
+          <div class="termin-item termin-item--next">
             <div class="termin-item__date">
               <span class="termin-item__day">13</span>
               <span class="termin-item__month">Feb. 2027</span>
@@ -329,7 +326,7 @@
               <p class="termin-item__detail">10:00–17:00 | ASZ Eching</p>
             </div>
             <div class="termin-item__cta">
-              <a href="#anmeldung" class="btn btn--secondary">Platz reservieren</a>
+              <a href="#anmeldung" class="btn btn--primary">Platz reservieren</a>
             </div>
           </div>
 
@@ -497,7 +494,6 @@
             <label for="termin">Gewünschter Termin *</label>
             <select id="termin" name="termin" required>
               <option value="" disabled selected>Bitte wählen Sie einen Termin</option>
-              <option value="2026-10-24">24. Oktober 2026</option>
               <option value="2027-02-13">13. Februar 2027</option>
               <option value="2027-04-10">10. April 2027</option>
               <option value="2027-06-12">12. Juni 2027</option>
